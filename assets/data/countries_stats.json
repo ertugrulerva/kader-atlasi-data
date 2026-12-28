@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-01-15",
+  "updatedAt": "2026-12-28",
   "sources": [
     "Dünya Bankası",
     "DSÖ",
@@ -9,381 +9,381 @@
   "countries": [
     {
       "countryCode": "TR",
-      "lifeExpectancy": 78.6,
-      "gdpPerCapita": 13100,
-      "urbanizationRate": 77,
-      "literacyRate": 96.7,
-      "cleanWaterAccess": 97.4,
-      "meanSchoolingYears": 8.8
+      "lifeExpectancy": 77.4,
+      "gdpPerCapita": 18664,
+      "urbanizationRate": 89,
+      "literacyRate": 97.3,
+      "cleanWaterAccess": 96.0,
+      "meanSchoolingYears": 7.0
     },
     {
       "countryCode": "IN",
-      "lifeExpectancy": 70.8,
-      "gdpPerCapita": 2700,
+      "lifeExpectancy": 72.2,
+      "gdpPerCapita": 2670,
       "urbanizationRate": 36,
-      "literacyRate": 76.3,
-      "cleanWaterAccess": 92.8,
-      "meanSchoolingYears": 6.6
+      "literacyRate": 78.2,
+      "cleanWaterAccess": 95.7,
+      "meanSchoolingYears": 6.2
     },
     {
       "countryCode": "NG",
-      "lifeExpectancy": 55.7,
-      "gdpPerCapita": 2100,
-      "urbanizationRate": 54,
-      "literacyRate": 62.0,
-      "cleanWaterAccess": 77.6,
+      "lifeExpectancy": 54.6,
+      "gdpPerCapita": 1224,
+      "urbanizationRate": 64,
+      "literacyRate": 70.4,
+      "cleanWaterAccess": 82.2,
       "meanSchoolingYears": 7.6
     },
     {
       "countryCode": "CN",
-      "lifeExpectancy": 78.2,
-      "gdpPerCapita": 12700,
-      "urbanizationRate": 65,
-      "literacyRate": 97.2,
-      "cleanWaterAccess": 95.8,
-      "meanSchoolingYears": 8.1
+      "lifeExpectancy": 78.0,
+      "gdpPerCapita": 13862,
+      "urbanizationRate": 66,
+      "literacyRate": 96.7,
+      "cleanWaterAccess": 96.1,
+      "meanSchoolingYears": 7.5
     },
     {
       "countryCode": "US",
-      "lifeExpectancy": 77.5,
-      "gdpPerCapita": 81600,
-      "urbanizationRate": 83,
+      "lifeExpectancy": 78.9,
+      "gdpPerCapita": 90027,
+      "urbanizationRate": 80,
       "literacyRate": 99.0,
-      "cleanWaterAccess": 99.7,
-      "meanSchoolingYears": 13.6
+      "cleanWaterAccess": 100.0,
+      "meanSchoolingYears": 13.2
     },
     {
       "countryCode": "DE",
-      "lifeExpectancy": 81.2,
-      "gdpPerCapita": 52700,
-      "urbanizationRate": 78,
+      "lifeExpectancy": 80.8,
+      "gdpPerCapita": 61283,
+      "urbanizationRate": 82,
       "literacyRate": 99.0,
-      "cleanWaterAccess": 99.9,
-      "meanSchoolingYears": 14.3
+      "cleanWaterAccess": 100.0,
+      "meanSchoolingYears": 12.4
     },
     {
       "countryCode": "JP",
-      "lifeExpectancy": 84.8,
-      "gdpPerCapita": 34000,
+      "lifeExpectancy": 84.0,
+      "gdpPerCapita": 35951,
       "urbanizationRate": 92,
       "literacyRate": 99.0,
       "cleanWaterAccess": 99.2,
-      "meanSchoolingYears": 13.4
+      "meanSchoolingYears": 11.6
     },
     {
       "countryCode": "BR",
-      "lifeExpectancy": 75.8,
-      "gdpPerCapita": 10000,
+      "lifeExpectancy": 76.0,
+      "gdpPerCapita": 10713,
       "urbanizationRate": 88,
-      "literacyRate": 94.7,
-      "cleanWaterAccess": 99.1,
-      "meanSchoolingYears": 8.3
+      "literacyRate": 95.1,
+      "cleanWaterAccess": 100.0,
+      "meanSchoolingYears": 7.9
     },
     {
       "countryCode": "MA",
-      "lifeExpectancy": 75.0,
-      "gdpPerCapita": 3800,
-      "urbanizationRate": 65,
-      "literacyRate": 77.4,
-      "cleanWaterAccess": 92.3,
-      "meanSchoolingYears": 6.1
+      "lifeExpectancy": 75.5,
+      "gdpPerCapita": 4713,
+      "urbanizationRate": 63,
+      "literacyRate": 64.3,
+      "cleanWaterAccess": 92.2,
+      "meanSchoolingYears": 5.0
     },
     {
       "countryCode": "ET",
-      "lifeExpectancy": 66.6,
-      "gdpPerCapita": 1100,
-      "urbanizationRate": 23,
-      "literacyRate": 51.8,
-      "cleanWaterAccess": 52.1,
+      "lifeExpectancy": 67.6,
+      "gdpPerCapita": 933,
+      "urbanizationRate": 24,
+      "literacyRate": 58.2,
+      "cleanWaterAccess": 55.6,
       "meanSchoolingYears": 3.4
     },
     {
       "countryCode": "NO",
-      "lifeExpectancy": 83.4,
-      "gdpPerCapita": 87900,
+      "lifeExpectancy": 83.2,
+      "gdpPerCapita": 94594,
       "urbanizationRate": 84,
       "literacyRate": 99.0,
       "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 13.1
+      "meanSchoolingYears": 11.6
     },
     {
       "countryCode": "ID",
       "lifeExpectancy": 71.3,
-      "gdpPerCapita": 4900,
+      "gdpPerCapita": 5060,
       "urbanizationRate": 59,
       "literacyRate": 96.0,
-      "cleanWaterAccess": 93.1,
-      "meanSchoolingYears": 8.6
+      "cleanWaterAccess": 89.0,
+      "meanSchoolingYears": 7.6
     },
     {
       "countryCode": "MX",
-      "lifeExpectancy": 75.1,
-      "gdpPerCapita": 13800,
-      "urbanizationRate": 81,
-      "literacyRate": 95.3,
-      "cleanWaterAccess": 99.4,
-      "meanSchoolingYears": 9.2
+      "lifeExpectancy": 75.3,
+      "gdpPerCapita": 13907,
+      "urbanizationRate": 80,
+      "literacyRate": 96.0,
+      "cleanWaterAccess": 99.5,
+      "meanSchoolingYears": 8.8
     },
     {
       "countryCode": "EG",
       "lifeExpectancy": 71.8,
-      "gdpPerCapita": 3500,
+      "gdpPerCapita": 3086,
       "urbanizationRate": 43,
-      "literacyRate": 74.5,
-      "cleanWaterAccess": 99.4,
-      "meanSchoolingYears": 9.8
+      "literacyRate": 80.4,
+      "cleanWaterAccess": 97.3,
+      "meanSchoolingYears": 7.2
     },
     {
       "countryCode": "KR",
-      "lifeExpectancy": 83.7,
-      "gdpPerCapita": 33100,
+      "lifeExpectancy": 83.6,
+      "gdpPerCapita": 36408,
       "urbanizationRate": 81,
-      "literacyRate": 98.8,
-      "cleanWaterAccess": 99.9,
+      "literacyRate": 98.0,
+      "cleanWaterAccess": 100.0,
       "meanSchoolingYears": 12.6
     },
     {
       "countryCode": "PK",
-      "lifeExpectancy": 66.8,
-      "gdpPerCapita": 1500,
-      "urbanizationRate": 38,
+      "lifeExpectancy": 67.8,
+      "gdpPerCapita": 1601,
+      "urbanizationRate": 40,
       "literacyRate": 58.0,
-      "cleanWaterAccess": 90.6,
-      "meanSchoolingYears": 4.4
+      "cleanWaterAccess": 90.7,
+      "meanSchoolingYears": 5.0
     },
     {
       "countryCode": "FR",
-      "lifeExpectancy": 82.9,
-      "gdpPerCapita": 44400,
-      "urbanizationRate": 82,
+      "lifeExpectancy": 83.0,
+      "gdpPerCapita": 48985,
+      "urbanizationRate": 79,
       "literacyRate": 99.0,
       "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 11.7
-    },
-    {
-      "countryCode": "GB",
-      "lifeExpectancy": 81.5,
-      "gdpPerCapita": 48900,
-      "urbanizationRate": 84,
-      "literacyRate": 99.0,
-      "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 13.4
-    },
-    {
-      "countryCode": "IT",
-      "lifeExpectancy": 83.5,
-      "gdpPerCapita": 38300,
-      "urbanizationRate": 72,
-      "literacyRate": 99.2,
-      "cleanWaterAccess": 99.9,
       "meanSchoolingYears": 10.7
     },
     {
-      "countryCode": "ES",
-      "lifeExpectancy": 83.8,
-      "gdpPerCapita": 33000,
-      "urbanizationRate": 81,
-      "literacyRate": 98.6,
+      "countryCode": "GB",
+      "lifeExpectancy": 81.4,
+      "gdpPerCapita": 57679,
+      "urbanizationRate": 83,
+      "literacyRate": 99.0,
+      "cleanWaterAccess": 100.0,
+      "meanSchoolingYears": 12.2
+    },
+    {
+      "countryCode": "IT",
+      "lifeExpectancy": 84.0,
+      "gdpPerCapita": 43422,
+      "urbanizationRate": 70,
+      "literacyRate": 99.3,
       "cleanWaterAccess": 99.9,
-      "meanSchoolingYears": 10.6
+      "meanSchoolingYears": 9.6
+    },
+    {
+      "countryCode": "ES",
+      "lifeExpectancy": 83.9,
+      "gdpPerCapita": 38690,
+      "urbanizationRate": 81,
+      "literacyRate": 99.7,
+      "cleanWaterAccess": 99.9,
+      "meanSchoolingYears": 10.3
     },
     {
       "countryCode": "RU",
-      "lifeExpectancy": 72.8,
-      "gdpPerCapita": 13800,
+      "lifeExpectancy": 73.4,
+      "gdpPerCapita": 17547,
       "urbanizationRate": 75,
-      "literacyRate": 99.7,
-      "cleanWaterAccess": 97.1,
-      "meanSchoolingYears": 12.4
+      "literacyRate": 99.9,
+      "cleanWaterAccess": 96.9,
+      "meanSchoolingYears": 11.5
     },
     {
       "countryCode": "CA",
-      "lifeExpectancy": 82.6,
-      "gdpPerCapita": 53300,
-      "urbanizationRate": 82,
+      "lifeExpectancy": 82.1,
+      "gdpPerCapita": 55728,
+      "urbanizationRate": 83,
       "literacyRate": 99.0,
-      "cleanWaterAccess": 99.1,
-      "meanSchoolingYears": 13.9
+      "cleanWaterAccess": 98.3,
+      "meanSchoolingYears": 12.3
     },
     {
       "countryCode": "AR",
-      "lifeExpectancy": 76.7,
-      "gdpPerCapita": 13700,
+      "lifeExpectancy": 77.5,
+      "gdpPerCapita": 14944,
       "urbanizationRate": 92,
-      "literacyRate": 99.0,
+      "literacyRate": 99.1,
       "cleanWaterAccess": 99.0,
-      "meanSchoolingYears": 11.1
+      "meanSchoolingYears": 9.5
     },
     {
       "countryCode": "CO",
-      "lifeExpectancy": 77.2,
-      "gdpPerCapita": 6900,
-      "urbanizationRate": 82,
-      "literacyRate": 95.6,
-      "cleanWaterAccess": 97.5,
+      "lifeExpectancy": 77.9,
+      "gdpPerCapita": 8556,
+      "urbanizationRate": 79,
+      "literacyRate": 95.5,
+      "cleanWaterAccess": 97.1,
       "meanSchoolingYears": 8.9
     },
     {
       "countryCode": "ZA",
-      "lifeExpectancy": 65.3,
-      "gdpPerCapita": 6200,
-      "urbanizationRate": 69,
-      "literacyRate": 90.0,
-      "cleanWaterAccess": 94.1,
-      "meanSchoolingYears": 11.4
+      "lifeExpectancy": 66.3,
+      "gdpPerCapita": 6945,
+      "urbanizationRate": 64,
+      "literacyRate": 91.2,
+      "cleanWaterAccess": 90.2,
+      "meanSchoolingYears": 9.7
     },
     {
       "countryCode": "KE",
-      "lifeExpectancy": 67.2,
-      "gdpPerCapita": 2100,
-      "urbanizationRate": 30,
-      "literacyRate": 82.9,
-      "cleanWaterAccess": 63.0,
-      "meanSchoolingYears": 7.7
+      "lifeExpectancy": 63.8,
+      "gdpPerCapita": 2363,
+      "urbanizationRate": 32,
+      "literacyRate": 82.2,
+      "cleanWaterAccess": 65.6,
+      "meanSchoolingYears": 6.1
     },
     {
       "countryCode": "SA",
-      "lifeExpectancy": 77.9,
-      "gdpPerCapita": 32500,
+      "lifeExpectancy": 79.0,
+      "gdpPerCapita": 34445,
       "urbanizationRate": 85,
-      "literacyRate": 97.6,
-      "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 11.3
-    },
-    {
-      "countryCode": "VN",
-      "lifeExpectancy": 74.6,
-      "gdpPerCapita": 4300,
-      "urbanizationRate": 39,
-      "literacyRate": 95.8,
-      "cleanWaterAccess": 98.1,
+      "literacyRate": 97.9,
+      "cleanWaterAccess": 99.0,
       "meanSchoolingYears": 8.5
     },
     {
+      "countryCode": "VN",
+      "lifeExpectancy": 74.7,
+      "gdpPerCapita": 5066,
+      "urbanizationRate": 39,
+      "literacyRate": 96.1,
+      "cleanWaterAccess": 98.8,
+      "meanSchoolingYears": 7.2
+    },
+    {
       "countryCode": "PH",
-      "lifeExpectancy": 72.1,
-      "gdpPerCapita": 3800,
-      "urbanizationRate": 48,
-      "literacyRate": 96.3,
-      "cleanWaterAccess": 94.3,
-      "meanSchoolingYears": 9.0
+      "lifeExpectancy": 69.9,
+      "gdpPerCapita": 4171,
+      "urbanizationRate": 56,
+      "literacyRate": 98.5,
+      "cleanWaterAccess": 95.9,
+      "meanSchoolingYears": 8.4
     },
     {
       "countryCode": "BD",
-      "lifeExpectancy": 73.7,
-      "gdpPerCapita": 2600,
-      "urbanizationRate": 40,
-      "literacyRate": 74.9,
-      "cleanWaterAccess": 97.7,
-      "meanSchoolingYears": 7.4
+      "lifeExpectancy": 74.9,
+      "gdpPerCapita": 2597,
+      "urbanizationRate": 33,
+      "literacyRate": 79.0,
+      "cleanWaterAccess": 98.8,
+      "meanSchoolingYears": 5.9
     },
     {
       "countryCode": "AU",
-      "lifeExpectancy": 83.6,
-      "gdpPerCapita": 64700,
-      "urbanizationRate": 86,
-      "literacyRate": 99.0,
-      "cleanWaterAccess": 99.9,
-      "meanSchoolingYears": 12.7
-    },
-    {
-      "countryCode": "SE",
-      "lifeExpectancy": 83.3,
-      "gdpPerCapita": 56300,
+      "lifeExpectancy": 83.1,
+      "gdpPerCapita": 65369,
       "urbanizationRate": 88,
       "literacyRate": 99.0,
       "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 12.7
+      "meanSchoolingYears": 11.5
+    },
+    {
+      "countryCode": "SE",
+      "lifeExpectancy": 84.1,
+      "gdpPerCapita": 63845,
+      "urbanizationRate": 89,
+      "literacyRate": 99.0,
+      "cleanWaterAccess": 99.8,
+      "meanSchoolingYears": 11.6
     },
     {
       "countryCode": "PL",
       "lifeExpectancy": 78.4,
-      "gdpPerCapita": 22100,
+      "gdpPerCapita": 28592,
       "urbanizationRate": 60,
-      "literacyRate": 99.8,
-      "cleanWaterAccess": 99.9,
-      "meanSchoolingYears": 13.2
+      "literacyRate": 98.7,
+      "cleanWaterAccess": 90.1,
+      "meanSchoolingYears": 11.3
     },
     {
       "countryCode": "CL",
-      "lifeExpectancy": 81.2,
-      "gdpPerCapita": 17000,
-      "urbanizationRate": 88,
-      "literacyRate": 97.2,
-      "cleanWaterAccess": 99.8,
-      "meanSchoolingYears": 11.1
+      "lifeExpectancy": 81.4,
+      "gdpPerCapita": 17995,
+      "urbanizationRate": 89,
+      "literacyRate": 98.0,
+      "cleanWaterAccess": 99.1,
+      "meanSchoolingYears": 9.8
     },
     {
       "countryCode": "PE",
-      "lifeExpectancy": 76.5,
-      "gdpPerCapita": 7800,
-      "urbanizationRate": 79,
-      "literacyRate": 94.5,
-      "cleanWaterAccess": 93.4,
-      "meanSchoolingYears": 10.0
+      "lifeExpectancy": 77.9,
+      "gdpPerCapita": 9684,
+      "urbanizationRate": 86,
+      "literacyRate": 93.7,
+      "cleanWaterAccess": 95.6,
+      "meanSchoolingYears": 8.9
     },
     {
       "countryCode": "IR",
-      "lifeExpectancy": 76.8,
-      "gdpPerCapita": 4500,
+      "lifeExpectancy": 77.9,
+      "gdpPerCapita": 4796,
       "urbanizationRate": 77,
-      "literacyRate": 89.0,
+      "literacyRate": 89.2,
       "cleanWaterAccess": 98.0,
-      "meanSchoolingYears": 10.7
+      "meanSchoolingYears": 8.9
     },
     {
       "countryCode": "TH",
-      "lifeExpectancy": 79.3,
-      "gdpPerCapita": 7200,
-      "urbanizationRate": 54,
-      "literacyRate": 94.1,
-      "cleanWaterAccess": 99.9,
+      "lifeExpectancy": 76.6,
+      "gdpPerCapita": 8056,
+      "urbanizationRate": 63,
+      "literacyRate": 98.2,
+      "cleanWaterAccess": 100.0,
       "meanSchoolingYears": 8.8
     },
     {
       "countryCode": "GH",
-      "lifeExpectancy": 65.5,
-      "gdpPerCapita": 2300,
+      "lifeExpectancy": 65.7,
+      "gdpPerCapita": 3257,
       "urbanizationRate": 59,
-      "literacyRate": 80.4,
-      "cleanWaterAccess": 87.7,
+      "literacyRate": 76.5,
+      "cleanWaterAccess": 89.9,
       "meanSchoolingYears": 8.3
     },
     {
       "countryCode": "KZ",
       "lifeExpectancy": 74.4,
-      "gdpPerCapita": 13100,
+      "gdpPerCapita": 14696,
       "urbanizationRate": 58,
-      "literacyRate": 99.8,
+      "literacyRate": 99.9,
       "cleanWaterAccess": 95.4,
-      "meanSchoolingYears": 12.4
+      "meanSchoolingYears": 11.3
     },
     {
       "countryCode": "NL",
-      "lifeExpectancy": 82.4,
-      "gdpPerCapita": 61800,
-      "urbanizationRate": 93,
+      "lifeExpectancy": 82.0,
+      "gdpPerCapita": 73131,
+      "urbanizationRate": 96,
       "literacyRate": 99.0,
       "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 12.6
+      "meanSchoolingYears": 11.4
     },
     {
       "countryCode": "NZ",
-      "lifeExpectancy": 82.8,
-      "gdpPerCapita": 48500,
-      "urbanizationRate": 87,
+      "lifeExpectancy": 82.0,
+      "gdpPerCapita": 49591,
+      "urbanizationRate": 84,
       "literacyRate": 99.0,
       "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 12.9
+      "meanSchoolingYears": 11.0
     },
     {
       "countryCode": "GR",
-      "lifeExpectancy": 81.6,
-      "gdpPerCapita": 22900,
-      "urbanizationRate": 81,
-      "literacyRate": 97.9,
+      "lifeExpectancy": 81.8,
+      "gdpPerCapita": 27064,
+      "urbanizationRate": 79,
+      "literacyRate": 93.9,
       "cleanWaterAccess": 100.0,
-      "meanSchoolingYears": 11.4
+      "meanSchoolingYears": 10.3
     }
   ]
 }
