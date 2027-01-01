@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-01",
   "sources": [
     "Dünya Bankası",
     "DSÖ",
@@ -147,7 +147,7 @@
       "lifeExpectancy": 67.8,
       "gdpPerCapita": 1601,
       "urbanizationRate": 40,
-      "literacyRate": 58.0,
+      "literacyRate": 60.9,
       "cleanWaterAccess": 90.7,
       "meanSchoolingYears": 5.0
     },
@@ -328,7 +328,7 @@
       "gdpPerCapita": 4796,
       "urbanizationRate": 77,
       "literacyRate": 89.2,
-      "cleanWaterAccess": 98.0,
+      "cleanWaterAccess": 97.9,
       "meanSchoolingYears": 8.9
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "countryCode": "KZ",
-      "lifeExpectancy": 74.4,
+      "lifeExpectancy": 74.5,
       "gdpPerCapita": 14696,
       "urbanizationRate": 58,
       "literacyRate": 99.9,
